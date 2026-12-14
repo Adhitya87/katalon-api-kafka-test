@@ -1,0 +1,13 @@
+# Katalon Studio generated & local files
+bin/
+Libs/
+Reports/
+Drivers/*.jar
+.classpath
+.project
+.settings/
+.gradle/
+build/
+*.log
+.DS_Store
+Thumbs.db

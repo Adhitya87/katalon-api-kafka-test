@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>RESTful API - Katalon berperan sebagai Consumer (HTTP GET) mengambil daftar resource &amp; detail berdasarkan ID serta memvalidasi schema JSON.</description>
+   <name>TC_API_02_Consumer_Get_Data</name>
+   <tag>REST_API,CONSUMER</tag>
+   <comment></comment>
+   <testCaseGuid>2002a111-1111-4111-8111-111111111102</testCaseGuid>
+</TestCaseEntity>

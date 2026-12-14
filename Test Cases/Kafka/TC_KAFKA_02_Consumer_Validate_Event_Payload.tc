@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Apache Kafka - Katalon bertindak sebagai Consumer untuk memfilter event spesifik berdasarkan field JSON dan memvalidasi kelengkapan schema event.</description>
+   <name>TC_KAFKA_02_Consumer_Validate_Event_Payload</name>
+   <tag>KAFKA,CONSUMER,SCHEMA</tag>
+   <comment></comment>
+   <testCaseGuid>3002a111-1111-4111-8111-111111111102</testCaseGuid>
+</TestCaseEntity>

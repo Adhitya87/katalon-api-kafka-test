@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Apache Kafka - Katalon bertindak sebagai Consumer untuk membaca pesan dari Kafka topic dan memvalidasi metadata serta format JSON.</description>
+   <name>TC_KAFKA_01_Consumer_Read_Messages</name>
+   <tag>KAFKA,CONSUMER</tag>
+   <comment></comment>
+   <testCaseGuid>3001a111-1111-4111-8111-111111111101</testCaseGuid>
+</TestCaseEntity>

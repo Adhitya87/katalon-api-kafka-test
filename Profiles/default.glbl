@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalVariableEntities>
+   <description>Default Execution Profile untuk pengujian RESTful API (Producer &amp; Consumer) dan Kafka Consumer</description>
+   <name>default</name>
+   <tag></tag>
+   <defaultProfile>true</defaultProfile>
+   <GlobalVariableEntity>
+      <description>Base URL RESTful API (dapat diganti ke service internal/staging)</description>
+      <initValue>'https://jsonplaceholder.typicode.com'</initValue>
+      <name>API_BASE_URL</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Batas SLA response time REST API dalam milidetik</description>
+      <initValue>5000</initValue>
+      <name>API_TIMEOUT_MS</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Menyimpan ID data terakhir yang dibuat oleh Katalon Producer</description>
+      <initValue>1</initValue>
+      <name>LAST_CREATED_ID</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Alamat Kafka Bootstrap Servers (pisahkan dengan koma jika multi-broker)</description>
+      <initValue>'localhost:9092'</initValue>
+      <name>KAFKA_BOOTSTRAP_SERVERS</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Nama Kafka Topic yang dikonsumsi oleh Katalon</description>
+      <initValue>'order-events'</initValue>
+      <name>KAFKA_TOPIC</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Consumer Group ID untuk Katalon Kafka Consumer</description>
+      <initValue>'katalon-qa-consumer-group'</initValue>
+      <name>KAFKA_GROUP_ID</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Kebijakan auto.offset.reset (earliest | latest)</description>
+      <initValue>'earliest'</initValue>
+      <name>KAFKA_AUTO_OFFSET_RESET</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Durasi maksimum polling Kafka consumer dalam detik</description>
+      <initValue>15</initValue>
+      <name>KAFKA_POLL_TIMEOUT_SEC</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Jumlah maksimum pesan yang dibaca dalam satu sesi test consumer</description>
+      <initValue>10</initValue>
+      <name>KAFKA_MAX_MESSAGES</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Nama field JSON yang dicari pada pengujian validasi event Kafka</description>
+      <initValue>'eventType'</initValue>
+      <name>KAFKA_EXPECTED_FIELD</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Nilai field JSON yang diharapkan pada pengujian validasi event Kafka</description>
+      <initValue>'ORDER_CREATED'</initValue>
+      <name>KAFKA_EXPECTED_VALUE</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Security protocol Kafka (PLAINTEXT | SSL | SASL_PLAINTEXT | SASL_SSL)</description>
+      <initValue>'PLAINTEXT'</initValue>
+      <name>KAFKA_SECURITY_PROTOCOL</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Opsional: SASL mechanism jika broker memakai autentikasi (PLAIN | SCRAM-SHA-256 | SCRAM-SHA-512)</description>
+      <initValue>''</initValue>
+      <name>KAFKA_SASL_MECHANISM</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Opsional: SASL JAAS config jika broker memakai autentikasi</description>
+      <initValue>''</initValue>
+      <name>KAFKA_SASL_JAAS_CONFIG</name>
+   </GlobalVariableEntity>
+</GlobalVariableEntities>

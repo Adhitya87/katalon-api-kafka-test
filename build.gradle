@@ -1,0 +1,16 @@
+plugins {
+  id 'java'
+  id 'groovy'
+  id 'com.github.johnrengelman.shadow' version '7.1.2'
+  id 'com.katalon.gradle-plugin' version '0.1.1'
+}
+
+repositories {
+  mavenCentral()
+}
+
+dependencies {
+  // Apache Kafka Client untuk Katalon sebagai Kafka Consumer
+  implementation 'org.apache.kafka:kafka-clients:3.7.0'
+  implementation 'org.slf4j:slf4j-simple:2.0.12'
+}

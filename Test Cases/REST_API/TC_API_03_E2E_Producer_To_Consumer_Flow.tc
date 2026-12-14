@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>RESTful API - Alur End-to-End Katalon sebagai Producer (POST, PUT, DELETE) dan Consumer (GET) termasuk negative check 404.</description>
+   <name>TC_API_03_E2E_Producer_To_Consumer_Flow</name>
+   <tag>REST_API,E2E,PRODUCER,CONSUMER</tag>
+   <comment></comment>
+   <testCaseGuid>2003a111-1111-4111-8111-111111111103</testCaseGuid>
+</TestCaseEntity>
